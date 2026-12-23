@@ -1,28 +1,36 @@
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { siteConfig } from "@/data/site";
+import { segments } from "@/lib/catalog";
 import { getGeneralWhatsAppUrl } from "@/lib/whatsapp";
 
 export function Footer() {
   return (
-    <footer className="border-t border-ink/8 bg-surface">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
+    <footer className="border-t-4 border-primary bg-surface">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr] lg:px-8">
         <div>
-          <p className="font-display text-2xl text-ink">{siteConfig.name}</p>
+          <Logo />
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-ink/65">
             {siteConfig.description}
           </p>
         </div>
 
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
-            Navegação
-          </p>
+          <p className="eyebrow">Produtos</p>
           <ul className="mt-4 space-y-2 text-sm text-ink/70">
-            <li>
-              <Link href="/#catalogo" className="hover:text-ink">
-                Catálogo
-              </Link>
-            </li>
+            {segments.map((segment) => (
+              <li key={segment.slug}>
+                <Link href={`/categoria/${segment.slug}`} className="hover:text-ink">
+                  {segment.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <p className="eyebrow">A loja</p>
+          <ul className="mt-4 space-y-2 text-sm text-ink/70">
             <li>
               <Link href="/#sobre" className="hover:text-ink">
                 Sobre
@@ -42,9 +50,7 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
-            Contato
-          </p>
+          <p className="eyebrow">Contato</p>
           <ul className="mt-4 space-y-2 text-sm text-ink/70">
             <li>{siteConfig.address.full}</li>
             <li>
@@ -80,7 +86,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-ink/8">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-ink/50 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pb-24 pt-5 text-xs text-ink/50 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8 lg:pb-5">
           <p>
             © {siteConfig.copyrightYear} {siteConfig.name}. Todos os direitos
             reservados.

@@ -9,8 +9,8 @@ export function About() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-surface">
             <Image
-              src="/images/products/post-nov17.jpg"
-              alt="Equipe Lucan Confecções com uniformes personalizados"
+              src="/images/sections/atendimento.webp"
+              alt="Atendimento a profissionais da saúde"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -19,10 +19,10 @@ export function About() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+          <p className="eyebrow">
             A empresa
           </p>
-          <h2 className="mt-3 font-display text-3xl text-ink sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-extrabold text-ink sm:text-4xl">
             Confecção local com presença em toda Lavras
           </h2>
           <p className="mt-5 text-base leading-relaxed text-ink/70">

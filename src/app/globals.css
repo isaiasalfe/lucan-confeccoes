@@ -2,26 +2,35 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #1a1a1a;
-  --surface: #f6f7f5;
-  --accent: #1f6f5b;
-  --accent-dark: #165445;
-  --ink: #1a1a1a;
+  --foreground: #141414;
+  --surface: #f6f6f4;
+  /* Amarelo vivo: usar como fundo, sempre com texto preto por cima. */
+  --primary: #ffd100;
+  --primary-hover: #f5bd00;
+  --primary-soft: #fff6cc;
+  --ink: #141414;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
-  --color-accent: var(--accent);
-  --color-accent-dark: var(--accent-dark);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
   --color-ink: var(--ink);
   --font-sans: var(--font-manrope);
-  --font-display: var(--font-fraunces);
+  --font-display: var(--font-outfit);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
 }
 
 body {
@@ -31,10 +40,269 @@ body {
 }
 
 .font-display {
-  font-family: var(--font-fraunces), Georgia, serif;
+  font-family: var(--font-outfit), system-ui, sans-serif;
 }
 
 ::selection {
-  background: color-mix(in oklab, var(--accent) 25%, white);
+  background: var(--primary);
   color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@layer components {
+  /* Rótulo de seção com "marca-texto" amarelo */
+  .eyebrow {
+    display: inline-block;
+    padding: 0 0.35em;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    background: linear-gradient(transparent 45%, var(--primary) 45%);
+  }
+
+  .btn-primary {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--primary);
+    color: var(--ink);
+    font-weight: 700;
+    transition:
+      background-color 0.2s,
+      transform 0.2s var(--ease-out-soft);
+  }
+  .btn-primary:active {
+    transform: scale(0.97);
+  }
+  /* brilho que atravessa o botão no hover */
+  .btn-primary::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.65) 50%, transparent 70%);
+    transform: translateX(-120%);
+  }
+  @media (hover: hover) {
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+    .btn-primary:hover::after {
+      transform: translateX(120%);
+      transition: transform 0.7s var(--ease-out-soft);
+    }
+  }
+
+  /* ---------- Foto do produto: frente/verso com fade + zoom ---------- */
+  .media-img {
+    object-fit: cover;
+    transition:
+      opacity 0.5s var(--ease-out-soft),
+      scale 0.9s var(--ease-out-soft);
+  }
+  .media-back {
+    opacity: 0;
+  }
+  .media[data-back="true"] .media-front {
+    scale: 1.1;
+  }
+  .media[data-back="true"] .media-back {
+    opacity: 1;
+    scale: 1.08;
+  }
+  @media (hover: hover) {
+    .media:hover .media-front {
+      scale: 1.1;
+    }
+    .media:hover .media-back {
+      opacity: 1;
+      scale: 1.08;
+    }
+  }
+  .media:has(:focus-visible) .media-back {
+    opacity: 1;
+  }
+
+  /* Camada de uma cor: entra com fade + zoom ao trocar de cor */
+  .color-enter {
+    animation: color-in 0.8s var(--ease-out-soft) both;
+  }
+
+  /* Carrossel */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Gavetas e modais (<dialog>) */
+  .drawer {
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0;
+    height: 100dvh;
+    max-height: 100dvh;
+    width: min(26rem, 100vw);
+    max-width: 100vw;
+    border: 0;
+    padding: 0;
+    background: var(--background);
+    color: var(--ink);
+    translate: 100% 0;
+    transition:
+      translate 0.35s var(--ease-out-soft),
+      overlay 0.35s allow-discrete,
+      display 0.35s allow-discrete;
+  }
+  .drawer-left {
+    inset: 0 auto 0 0;
+    translate: -100% 0;
+  }
+  .drawer[open] {
+    translate: 0 0;
+  }
+  @starting-style {
+    .drawer[open] {
+      translate: 100% 0;
+    }
+    .drawer-left[open] {
+      translate: -100% 0;
+    }
+  }
+  .drawer::backdrop {
+    background: rgb(20 20 20 / 0.35);
+    backdrop-filter: blur(4px);
+  }
+
+  .skeleton {
+    background: linear-gradient(100deg, #ececea 40%, #f7f7f5 50%, #ececea 60%) 0 0 / 200% 100%;
+    animation: shimmer 1.4s linear infinite;
+  }
+}
+
+@keyframes color-in {
+  from {
+    opacity: 0;
+    scale: 1.12;
+  }
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes marquee {
+  to {
+    translate: -50% 0;
+  }
+}
+.marquee {
+  animation: marquee 32s linear infinite;
+}
+.marquee-area:hover .marquee,
+.marquee-area:focus-within .marquee {
+  animation-play-state: paused;
+}
+
+/* Banner: zoom lento + barra de progresso */
+.hero-media {
+  scale: 1.12;
+  transition: scale 1.2s var(--ease-out-soft);
+}
+.hero-slide[data-active="true"] .hero-media {
+  scale: 1;
+  transition: scale 2s var(--ease-out-soft);
+}
+@keyframes hero-progress {
+  from {
+    scale: 0 1;
+  }
+}
+.hero-progress {
+  transform-origin: left;
+  animation: hero-progress 6s linear both;
+}
+.hero-paused .hero-progress {
+  animation-play-state: paused;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    translate: 0 1.25rem;
+  }
+}
+.hero-slide[data-active="true"] .rise {
+  animation: rise-in 0.8s var(--ease-out-soft) both;
+}
+
+@keyframes topbar-in {
+  from {
+    opacity: 0;
+    translate: 0 100%;
+  }
+}
+.topbar-msg {
+  animation: topbar-in 0.45s var(--ease-out-soft) both;
+}
+
+@keyframes shake {
+  20%,
+  60% {
+    translate: -5px 0;
+  }
+  40%,
+  80% {
+    translate: 5px 0;
+  }
+}
+.shake {
+  animation: shake 0.4s ease;
+}
+
+@keyframes bump {
+  40% {
+    scale: 1.45;
+  }
+}
+.bump {
+  animation: bump 0.45s var(--ease-out-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+  .marquee,
+  .shake,
+  .bump,
+  .skeleton,
+  .topbar-msg,
+  .hero-slide .rise,
+  .hero-progress,
+  .color-enter {
+    animation: none !important;
+  }
+  .hero-media,
+  .media .media-img {
+    scale: 1 !important;
+  }
 }

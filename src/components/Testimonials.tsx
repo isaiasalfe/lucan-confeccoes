@@ -12,7 +12,7 @@ function Stars({ rating }: { rating: number }) {
       {Array.from({ length: 5 }).map((_, index) => (
         <span
           key={index}
-          className={index < rating ? "text-amber-500" : "text-ink/20"}
+          className={index < rating ? "text-[#f5a800]" : "text-ink/20"}
         >
           ★
         </span>
@@ -40,10 +40,10 @@ export function Testimonials() {
         <Reveal>
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+              <p className="eyebrow">
                 Depoimentos
               </p>
-              <h2 className="mt-3 font-display text-3xl text-ink sm:text-4xl">
+              <h2 className="mt-3 font-display text-3xl font-extrabold text-ink sm:text-4xl">
                 O que nossos clientes dizem
               </h2>
             </div>
@@ -61,13 +61,13 @@ export function Testimonials() {
 
         <Reveal delay={0.08}>
           <div className="mt-10 overflow-hidden rounded-[2rem] border border-ink/8 bg-white p-8 sm:p-10">
-            <AnimatePresence mode="wait">
+            <AnimatePresence mode="wait" initial={false}>
               <motion.blockquote
                 key={current.id}
-                initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+                initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={reduceMotion ? undefined : { opacity: 0, y: -12 }}
-                transition={{ duration: 0.35 }}
+                exit={{ opacity: 0, y: -12 }}
+                transition={{ duration: reduceMotion ? 0 : 0.35 }}
                 className="max-w-3xl"
               >
                 <Stars rating={current.rating} />
@@ -89,7 +89,7 @@ export function Testimonials() {
                   onClick={() => setIndex(itemIndex)}
                   className={`h-2.5 rounded-full transition-all ${
                     itemIndex === index
-                      ? "w-8 bg-accent"
+                      ? "w-8 bg-primary"
                       : "w-2.5 bg-ink/15 hover:bg-ink/30"
                   }`}
                 />

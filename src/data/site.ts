@@ -48,4 +48,19 @@ export const siteConfig = {
   },
   foundedYear: 2009,
   copyrightYear: 2026,
+  /** Mensagens que se alternam na faixa amarela do topo. */
+  announcements: [
+    "Frete grátis — consulte as condições",
+    "Uniformes e jalecos personalizados",
+    "Parcele em até 4x sem juros",
+  ],
+  /** Faixa em movimento abaixo do banner. Anuncie só o que a loja oferece. */
+  benefits: [
+    { icon: "truck", title: "Entrega rápida", text: "Pronta entrega na loja" },
+    { icon: "box", title: "Frete grátis", text: "Consulte condições" },
+    { icon: "card", title: "Parcelamento", text: "Até 4x sem juros" },
+    { icon: "needle", title: "Personalização", text: "Bordado e gravação a laser" },
+    { icon: "pin", title: "Loja em Lavras", text: "Atendimento próximo" },
+    { icon: "chat", title: "Orçamento", text: "Rápido pelo WhatsApp" },
+  ],
 } as const;

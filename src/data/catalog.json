@@ -1,0 +1,1081 @@
+{
+  "settings": {
+    "maxInstallments": 4,
+    "minInstallmentValue": 30
+  },
+  "categories": [
+    {
+      "slug": "jalecos",
+      "label": "Jalecos",
+      "description": "Gabardine e oxford, com bordado sob medida.",
+      "image": "/images/catalog/jaleco-gabardine-acinturado/azul-claro-verso.webp"
+    },
+    {
+      "slug": "uniformes",
+      "label": "Uniformes",
+      "description": "Saúde, escola e empresa.",
+      "image": "/images/catalog/scrub-feminino/preto-verso.webp"
+    },
+    {
+      "slug": "esportes",
+      "label": "Esportes",
+      "description": "Times, atléticas e treinos.",
+      "image": "/images/sections/time.webp"
+    },
+    {
+      "slug": "personalizados",
+      "label": "Personalizados",
+      "description": "Sua arte em camisetas e moletons.",
+      "image": "/images/catalog/terceirao/preto-verso.webp"
+    },
+    {
+      "slug": "acessorios",
+      "label": "Acessórios",
+      "description": "Garrafas, copos e toucas.",
+      "image": "/images/catalog/garrafa-dtf-uv/branco-frente.webp"
+    }
+  ],
+  "products": [
+    {
+      "slug": "jaleco-gabardine-acinturado",
+      "name": "Jaleco Gabardine Acinturado",
+      "category": "jalecos",
+      "featured": true,
+      "badge": "Mais vendido",
+      "description": "Jaleco em gabardine com modelagem acinturada, fechamento em zíper e gola padre. Personalizamos com bordado do nome, curso ou logo.",
+      "price": 198,
+      "rating": {
+        "value": 4.9,
+        "count": 37
+      },
+      "sizes": [
+        "PP",
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine-acinturado/branco-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine-acinturado/branco-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine-acinturado/marinho-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine-acinturado/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "rosa",
+          "name": "Rosa",
+          "hex": "#f0a9bd",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine-acinturado/rosa-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine-acinturado/rosa-verso.webp"
+          },
+          "unavailableSizes": [
+            "PP"
+          ]
+        },
+        {
+          "id": "azul-claro",
+          "name": "Azul-claro",
+          "hex": "#bcd6ea",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine-acinturado/azul-claro-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine-acinturado/azul-claro-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine-acinturado/preto-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine-acinturado/preto-verso.webp"
+          },
+          "unavailableSizes": [
+            "GG"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jaleco-oxford",
+      "name": "Jaleco Oxford Clássico",
+      "category": "jalecos",
+      "featured": true,
+      "description": "Jaleco em oxford, leve e fácil de lavar, com bolsos frontais. Ideal para o dia a dia em clínicas e laboratórios.",
+      "price": 168,
+      "rating": {
+        "value": 4.8,
+        "count": 41
+      },
+      "sizes": [
+        "PP",
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/jaleco-oxford/branco-frente.webp",
+            "back": "/images/catalog/jaleco-oxford/branco-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/jaleco-oxford/preto-frente.webp",
+            "back": "/images/catalog/jaleco-oxford/preto-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/jaleco-oxford/marinho-frente.webp",
+            "back": "/images/catalog/jaleco-oxford/marinho-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jaleco-gabardine",
+      "name": "Jaleco Gabardine Masculino",
+      "category": "jalecos",
+      "featured": false,
+      "description": "Jaleco masculino em gabardine, resistente e com ótimo caimento. Gola alta e zíper frontal.",
+      "price": 188,
+      "rating": {
+        "value": 4.7,
+        "count": 18
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XG"
+      ],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine/branco-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine/branco-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine/preto-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine/preto-verso.webp"
+          }
+        },
+        {
+          "id": "azul-royal",
+          "name": "Azul-royal",
+          "hex": "#1f4f9e",
+          "images": {
+            "front": "/images/catalog/jaleco-gabardine/azul-royal-frente.webp",
+            "back": "/images/catalog/jaleco-gabardine/azul-royal-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jaleco-oxford-acinturado",
+      "name": "Jaleco Oxford Acinturado",
+      "category": "jalecos",
+      "featured": true,
+      "description": "Corte acinturado com gola tipo alfaiataria. Combina leveza e visual sofisticado.",
+      "price": 178,
+      "rating": {
+        "value": 4.8,
+        "count": 22
+      },
+      "sizes": [
+        "PP",
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "off-white",
+          "name": "Off-white",
+          "hex": "#f1ece0",
+          "images": {
+            "front": "/images/catalog/jaleco-oxford-acinturado/off-white-frente.webp",
+            "back": "/images/catalog/jaleco-oxford-acinturado/off-white-verso.webp"
+          }
+        },
+        {
+          "id": "capuccino",
+          "name": "Capuccino",
+          "hex": "#c49872",
+          "images": {
+            "front": "/images/catalog/jaleco-oxford-acinturado/capuccino-frente.webp",
+            "back": "/images/catalog/jaleco-oxford-acinturado/capuccino-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/jaleco-oxford-acinturado/preto-frente.webp",
+            "back": "/images/catalog/jaleco-oxford-acinturado/preto-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jaleco-alfaiataria",
+      "name": "Jaleco Alfaiataria Botões",
+      "category": "jalecos",
+      "featured": false,
+      "badge": "Novo",
+      "description": "Modelagem de alfaiataria com botões dourados, para quem quer um jaleco com cara de blazer.",
+      "price": 228,
+      "rating": {
+        "value": 5,
+        "count": 9
+      },
+      "sizes": [
+        "PP",
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "off-white",
+          "name": "Off-white",
+          "hex": "#f1ece0",
+          "images": {
+            "front": "/images/catalog/jaleco-alfaiataria/off-white-frente.webp",
+            "back": "/images/catalog/jaleco-alfaiataria/off-white-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/jaleco-alfaiataria/preto-frente.webp",
+            "back": "/images/catalog/jaleco-alfaiataria/preto-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "scrub-feminino",
+      "name": "Uniforme Saúde Feminino (Scrub)",
+      "category": "uniformes",
+      "featured": true,
+      "badge": "Mais vendido",
+      "description": "Conjunto blusa e calça em tecido com elastano, confortável para plantões longos. Personalizamos com bordado.",
+      "price": 248,
+      "rating": {
+        "value": 4.9,
+        "count": 62
+      },
+      "sizes": [
+        "PP",
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/scrub-feminino/marinho-frente.webp",
+            "back": "/images/catalog/scrub-feminino/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/scrub-feminino/preto-frente.webp",
+            "back": "/images/catalog/scrub-feminino/preto-verso.webp"
+          }
+        },
+        {
+          "id": "marsala",
+          "name": "Marsala",
+          "hex": "#6e2231",
+          "images": {
+            "front": "/images/catalog/scrub-feminino/marsala-frente.webp",
+            "back": "/images/catalog/scrub-feminino/marsala-verso.webp"
+          },
+          "unavailableSizes": [
+            "P",
+            "M"
+          ]
+        },
+        {
+          "id": "azul-claro",
+          "name": "Azul-claro",
+          "hex": "#bcd6ea",
+          "images": {
+            "front": "/images/catalog/scrub-feminino/azul-claro-frente.webp",
+            "back": "/images/catalog/scrub-feminino/azul-claro-verso.webp"
+          }
+        },
+        {
+          "id": "marrom",
+          "name": "Marrom",
+          "hex": "#4b2e1f",
+          "images": {
+            "front": "/images/catalog/scrub-feminino/marrom-frente.webp",
+            "back": "/images/catalog/scrub-feminino/marrom-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "uniforme-corporativo",
+      "name": "Uniforme Corporativo Gola V",
+      "category": "uniformes",
+      "featured": true,
+      "description": "Conjunto masculino gola V para clínicas, empresas e equipes. Disponível com bordado da sua marca.",
+      "price": 188,
+      "rating": {
+        "value": 4.7,
+        "count": 15
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "azul-indigo",
+          "name": "Azul-índigo",
+          "hex": "#4a76b5",
+          "images": {
+            "front": "/images/catalog/uniforme-corporativo/azul-indigo-frente.webp",
+            "back": "/images/catalog/uniforme-corporativo/azul-indigo-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/uniforme-corporativo/marinho-frente.webp",
+            "back": "/images/catalog/uniforme-corporativo/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "chumbo",
+          "name": "Chumbo",
+          "hex": "#40485a",
+          "images": {
+            "front": "/images/catalog/uniforme-corporativo/chumbo-frente.webp",
+            "back": "/images/catalog/uniforme-corporativo/chumbo-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/uniforme-corporativo/preto-frente.webp",
+            "back": "/images/catalog/uniforme-corporativo/preto-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "uniforme-escolar",
+      "name": "Camisa Polo Escolar",
+      "category": "uniformes",
+      "featured": true,
+      "description": "Polo escolar com o emblema da escola. Informe a escola, os tamanhos e a quantidade para o orçamento.",
+      "price": null,
+      "rating": {
+        "value": 4.8,
+        "count": 54
+      },
+      "sizes": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "P",
+        "M",
+        "G"
+      ],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/uniforme-escolar/branco-frente.webp",
+            "back": "/images/catalog/uniforme-escolar/branco-verso.webp"
+          }
+        },
+        {
+          "id": "azul",
+          "name": "Azul",
+          "hex": "#1f5fbf",
+          "images": {
+            "front": "/images/catalog/uniforme-escolar/azul-frente.webp",
+            "back": "/images/catalog/uniforme-escolar/azul-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/uniforme-escolar/marinho-frente.webp",
+            "back": "/images/catalog/uniforme-escolar/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "verde",
+          "name": "Verde",
+          "hex": "#14794a",
+          "images": {
+            "front": "/images/catalog/uniforme-escolar/verde-frente.webp",
+            "back": "/images/catalog/uniforme-escolar/verde-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "camisa-futebol",
+      "name": "Camisa de Futebol Personalizada",
+      "category": "esportes",
+      "featured": true,
+      "badge": "Novo",
+      "description": "Camisa em dry fit com nome, número e escudo do seu time. Pedidos individuais ou para o elenco todo.",
+      "price": 89.9,
+      "rating": {
+        "value": 4.9,
+        "count": 28
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "amarelo",
+          "name": "Amarelo",
+          "hex": "#ffd100",
+          "images": {
+            "front": "/images/catalog/camisa-futebol/amarelo-frente.webp",
+            "back": "/images/catalog/camisa-futebol/amarelo-verso.webp"
+          }
+        },
+        {
+          "id": "azul",
+          "name": "Azul",
+          "hex": "#1f5fbf",
+          "images": {
+            "front": "/images/catalog/camisa-futebol/azul-frente.webp",
+            "back": "/images/catalog/camisa-futebol/azul-verso.webp"
+          }
+        },
+        {
+          "id": "vermelho",
+          "name": "Vermelho",
+          "hex": "#c8202f",
+          "images": {
+            "front": "/images/catalog/camisa-futebol/vermelho-frente.webp",
+            "back": "/images/catalog/camisa-futebol/vermelho-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/camisa-futebol/preto-frente.webp",
+            "back": "/images/catalog/camisa-futebol/preto-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "regata-treino",
+      "name": "Regata de Treino Personalizada",
+      "category": "esportes",
+      "featured": false,
+      "description": "Regata leve para basquete, vôlei e treinos, com nome e número.",
+      "price": 69.9,
+      "rating": {
+        "value": 4.7,
+        "count": 12
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/regata-treino/preto-frente.webp",
+            "back": "/images/catalog/regata-treino/preto-verso.webp"
+          }
+        },
+        {
+          "id": "amarelo",
+          "name": "Amarelo",
+          "hex": "#ffd100",
+          "images": {
+            "front": "/images/catalog/regata-treino/amarelo-frente.webp",
+            "back": "/images/catalog/regata-treino/amarelo-verso.webp"
+          }
+        },
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/regata-treino/branco-frente.webp",
+            "back": "/images/catalog/regata-treino/branco-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "camiseta-dry-fit",
+      "name": "Camiseta Dry Fit Treino",
+      "category": "esportes",
+      "featured": false,
+      "description": "Camiseta dry fit para corrida e academia, personalizada para equipes e eventos.",
+      "price": 59.9,
+      "rating": {
+        "value": 4.6,
+        "count": 19
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "amarelo",
+          "name": "Amarelo",
+          "hex": "#ffd100",
+          "images": {
+            "front": "/images/catalog/camiseta-dry-fit/amarelo-frente.webp",
+            "back": "/images/catalog/camiseta-dry-fit/amarelo-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/camiseta-dry-fit/preto-frente.webp",
+            "back": "/images/catalog/camiseta-dry-fit/preto-verso.webp"
+          }
+        },
+        {
+          "id": "azul",
+          "name": "Azul",
+          "hex": "#1f5fbf",
+          "images": {
+            "front": "/images/catalog/camiseta-dry-fit/azul-frente.webp",
+            "back": "/images/catalog/camiseta-dry-fit/azul-verso.webp"
+          }
+        },
+        {
+          "id": "verde",
+          "name": "Verde",
+          "hex": "#14794a",
+          "images": {
+            "front": "/images/catalog/camiseta-dry-fit/verde-frente.webp",
+            "back": "/images/catalog/camiseta-dry-fit/verde-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "moletom-atletica",
+      "name": "Moletom Atlética",
+      "category": "esportes",
+      "featured": false,
+      "description": "Moletom com capuz para atléticas e times universitários, com arte sob medida.",
+      "price": null,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/moletom-atletica/marinho-frente.webp",
+            "back": "/images/catalog/moletom-atletica/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/moletom-atletica/preto-frente.webp",
+            "back": "/images/catalog/moletom-atletica/preto-verso.webp"
+          }
+        },
+        {
+          "id": "cinza",
+          "name": "Cinza",
+          "hex": "#9a9da1",
+          "images": {
+            "front": "/images/catalog/moletom-atletica/cinza-frente.webp",
+            "back": "/images/catalog/moletom-atletica/cinza-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "camiseta-algodao-egipcio",
+      "name": "Camiseta Algodão Egípcio",
+      "category": "personalizados",
+      "featured": true,
+      "description": "Toque suave, modelagem slim e costura reforçada de ombro a ombro. Base excelente para a sua marca.",
+      "price": 69.9,
+      "rating": {
+        "value": 4.8,
+        "count": 33
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/camiseta-algodao-egipcio/branco-frente.webp",
+            "back": "/images/catalog/camiseta-algodao-egipcio/branco-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/camiseta-algodao-egipcio/preto-frente.webp",
+            "back": "/images/catalog/camiseta-algodao-egipcio/preto-verso.webp"
+          }
+        },
+        {
+          "id": "amarelo",
+          "name": "Amarelo",
+          "hex": "#ffd100",
+          "images": {
+            "front": "/images/catalog/camiseta-algodao-egipcio/amarelo-frente.webp",
+            "back": "/images/catalog/camiseta-algodao-egipcio/amarelo-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/camiseta-algodao-egipcio/marinho-frente.webp",
+            "back": "/images/catalog/camiseta-algodao-egipcio/marinho-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oversized-suedine",
+      "name": "Oversized Suedine",
+      "category": "personalizados",
+      "featured": false,
+      "description": "Caimento oversized em suedine, com visual contemporâneo. Estampa ou bordado conforme o projeto.",
+      "price": 89.9,
+      "rating": {
+        "value": 4.7,
+        "count": 14
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/oversized-suedine/preto-frente.webp",
+            "back": "/images/catalog/oversized-suedine/preto-verso.webp"
+          }
+        },
+        {
+          "id": "cinza",
+          "name": "Cinza",
+          "hex": "#9a9da1",
+          "images": {
+            "front": "/images/catalog/oversized-suedine/cinza-frente.webp",
+            "back": "/images/catalog/oversized-suedine/cinza-verso.webp"
+          }
+        },
+        {
+          "id": "rosa",
+          "name": "Rosa",
+          "hex": "#f0a9bd",
+          "images": {
+            "front": "/images/catalog/oversized-suedine/rosa-frente.webp",
+            "back": "/images/catalog/oversized-suedine/rosa-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "linha-ufla",
+      "name": "Camiseta Linha UFLA",
+      "category": "personalizados",
+      "featured": false,
+      "description": "Camisetas para cursos, atléticas e eventos acadêmicos da comunidade universitária.",
+      "price": 59.9,
+      "rating": {
+        "value": 4.9,
+        "count": 46
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/linha-ufla/branco-frente.webp",
+            "back": "/images/catalog/linha-ufla/branco-verso.webp"
+          }
+        },
+        {
+          "id": "vermelho",
+          "name": "Vermelho",
+          "hex": "#c8202f",
+          "images": {
+            "front": "/images/catalog/linha-ufla/vermelho-frente.webp",
+            "back": "/images/catalog/linha-ufla/vermelho-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/linha-ufla/preto-frente.webp",
+            "back": "/images/catalog/linha-ufla/preto-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "terceirao",
+      "name": "Moletom Terceirão",
+      "category": "personalizados",
+      "featured": true,
+      "description": "Moletom da turma para marcar o terceiro ano. Envie a arte ou a ideia e montamos com vocês.",
+      "price": null,
+      "rating": {
+        "value": 5,
+        "count": 21
+      },
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "colors": [
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/terceirao/preto-frente.webp",
+            "back": "/images/catalog/terceirao/preto-verso.webp"
+          }
+        },
+        {
+          "id": "vermelho",
+          "name": "Vermelho",
+          "hex": "#c8202f",
+          "images": {
+            "front": "/images/catalog/terceirao/vermelho-frente.webp",
+            "back": "/images/catalog/terceirao/vermelho-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/terceirao/marinho-frente.webp",
+            "back": "/images/catalog/terceirao/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "verde",
+          "name": "Verde",
+          "hex": "#14794a",
+          "images": {
+            "front": "/images/catalog/terceirao/verde-frente.webp",
+            "back": "/images/catalog/terceirao/verde-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "garrafa-termica",
+      "name": "Garrafa Térmica Personalizada",
+      "category": "acessorios",
+      "featured": true,
+      "description": "Garrafa térmica com gravação a laser de logo, nome ou arte.",
+      "price": 119.9,
+      "rating": {
+        "value": 4.9,
+        "count": 58
+      },
+      "sizes": [],
+      "colors": [
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/garrafa-termica/preto-frente.webp",
+            "back": "/images/catalog/garrafa-termica/preto-verso.webp"
+          }
+        },
+        {
+          "id": "inox",
+          "name": "Inox",
+          "hex": "#b9bec3",
+          "images": {
+            "front": "/images/catalog/garrafa-termica/inox-frente.webp",
+            "back": "/images/catalog/garrafa-termica/inox-verso.webp"
+          }
+        },
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/garrafa-termica/branco-frente.webp",
+            "back": "/images/catalog/garrafa-termica/branco-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/garrafa-termica/marinho-frente.webp",
+            "back": "/images/catalog/garrafa-termica/marinho-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "copo-termico",
+      "name": "Copo Térmico Personalizado",
+      "category": "acessorios",
+      "featured": true,
+      "description": "Copo térmico com tampa e gravação a laser. Ótimo para presente e brinde corporativo.",
+      "price": 79.9,
+      "rating": {
+        "value": 4.8,
+        "count": 40
+      },
+      "sizes": [],
+      "colors": [
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/copo-termico/preto-frente.webp",
+            "back": "/images/catalog/copo-termico/preto-verso.webp"
+          }
+        },
+        {
+          "id": "amarelo",
+          "name": "Amarelo",
+          "hex": "#ffd100",
+          "images": {
+            "front": "/images/catalog/copo-termico/amarelo-frente.webp",
+            "back": "/images/catalog/copo-termico/amarelo-verso.webp"
+          }
+        },
+        {
+          "id": "inox",
+          "name": "Inox",
+          "hex": "#b9bec3",
+          "images": {
+            "front": "/images/catalog/copo-termico/inox-frente.webp",
+            "back": "/images/catalog/copo-termico/inox-verso.webp"
+          }
+        },
+        {
+          "id": "rosa",
+          "name": "Rosa",
+          "hex": "#f0a9bd",
+          "images": {
+            "front": "/images/catalog/copo-termico/rosa-frente.webp",
+            "back": "/images/catalog/copo-termico/rosa-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "garrafa-dtf-uv",
+      "name": "Garrafa DTF UV",
+      "category": "acessorios",
+      "featured": false,
+      "description": "Impressão DTF UV com cores intensas e detalhes nítidos para artes coloridas.",
+      "price": 99.9,
+      "rating": {
+        "value": 4.7,
+        "count": 11
+      },
+      "sizes": [],
+      "colors": [
+        {
+          "id": "branco",
+          "name": "Branco",
+          "hex": "#ffffff",
+          "images": {
+            "front": "/images/catalog/garrafa-dtf-uv/branco-frente.webp",
+            "back": "/images/catalog/garrafa-dtf-uv/branco-verso.webp"
+          }
+        },
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/garrafa-dtf-uv/preto-frente.webp",
+            "back": "/images/catalog/garrafa-dtf-uv/preto-verso.webp"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "touca-bandana",
+      "name": "Touca Bandana Unissex",
+      "category": "acessorios",
+      "featured": false,
+      "description": "Touca cirúrgica com amarração ajustável, combina com jalecos e scrubs.",
+      "price": 49.9,
+      "rating": {
+        "value": 4.8,
+        "count": 27
+      },
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        {
+          "id": "preto",
+          "name": "Preto",
+          "hex": "#161616",
+          "images": {
+            "front": "/images/catalog/touca-bandana/preto-frente.webp",
+            "back": "/images/catalog/touca-bandana/preto-verso.webp"
+          }
+        },
+        {
+          "id": "marinho",
+          "name": "Azul-marinho",
+          "hex": "#1c2545",
+          "images": {
+            "front": "/images/catalog/touca-bandana/marinho-frente.webp",
+            "back": "/images/catalog/touca-bandana/marinho-verso.webp"
+          }
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "hex": "#e11d63",
+          "images": {
+            "front": "/images/catalog/touca-bandana/pink-frente.webp",
+            "back": "/images/catalog/touca-bandana/pink-verso.webp"
+          }
+        },
+        {
+          "id": "vinho",
+          "name": "Vinho",
+          "hex": "#8a1c2e",
+          "images": {
+            "front": "/images/catalog/touca-bandana/vinho-frente.webp",
+            "back": "/images/catalog/touca-bandana/vinho-verso.webp"
+          }
+        }
+      ]
+    }
+  ]
+}

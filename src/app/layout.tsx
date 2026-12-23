@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Manrope, Outfit } from "next/font/google";
+import { CartDrawer } from "@/components/cart/CartDrawer";
 import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
+import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
+import { Header } from "@/components/layout/Header";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 import { siteConfig } from "@/data/site";
+import { SITE_URL } from "@/lib/whatsapp";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -11,12 +14,13 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: `${siteConfig.name} | Uniformes e personalização em Lavras`,
     template: `%s | ${siteConfig.name}`,
@@ -32,14 +36,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="pt-BR"
-      className={`${manrope.variable} ${fraunces.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-white text-ink">
+    <html lang="pt-BR" className={`${manrope.variable} ${outfit.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-white text-ink">
+        <AnnouncementBar />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <CartDrawer />
         <WhatsAppFab />
       </body>
     </html>

@@ -8,10 +8,10 @@ export function Contact() {
     <section id="contato" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+          <p className="eyebrow">
             Contato
           </p>
-          <h2 className="mt-3 max-w-xl font-display text-3xl text-ink sm:text-4xl">
+          <h2 className="mt-3 max-w-xl font-display text-3xl font-extrabold text-ink sm:text-4xl">
             Visite a loja ou fale conosco agora
           </h2>
         </Reveal>
@@ -20,7 +20,7 @@ export function Contact() {
           <Reveal>
             <div className="space-y-6 rounded-[2rem] border border-ink/8 bg-surface p-7 sm:p-8">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
+                <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-ink">
                   Endereço
                 </p>
                 <p className="mt-2 text-base text-ink">{siteConfig.address.full}</p>
@@ -28,14 +28,14 @@ export function Contact() {
                   href={siteConfig.address.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-2 inline-block text-sm font-semibold text-accent hover:underline"
+                  className="mt-2 inline-block text-sm font-bold text-ink underline decoration-primary decoration-4 underline-offset-4"
                 >
                   Abrir no Google Maps
                 </a>
               </div>
 
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
+                <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-ink">
                   Horários
                 </p>
                 <ul className="mt-2 space-y-1 text-sm text-ink/75">
@@ -53,7 +53,7 @@ export function Contact() {
                   Telefone:{" "}
                   <a
                     href={`tel:+${siteConfig.phone.number}`}
-                    className="font-semibold text-ink hover:text-accent"
+                    className="font-semibold text-ink hover:underline"
                   >
                     {siteConfig.phone.display}
                   </a>
@@ -62,7 +62,7 @@ export function Contact() {
                   E-mail:{" "}
                   <a
                     href={`mailto:${siteConfig.email}`}
-                    className="font-semibold text-ink hover:text-accent"
+                    className="font-semibold text-ink hover:underline"
                   >
                     {siteConfig.email}
                   </a>
@@ -73,7 +73,7 @@ export function Contact() {
                     href={siteConfig.instagram.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-ink hover:text-accent"
+                    className="font-semibold text-ink hover:underline"
                   >
                     {siteConfig.instagram.handle}
                   </a>
