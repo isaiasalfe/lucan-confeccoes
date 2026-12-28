@@ -3,9 +3,7 @@
 import Link from "next/link";
 import { getImageProps } from "next/image";
 import { useRef, useState } from "react";
-import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { heroSlides, type HeroSlide } from "@/data/hero";
-import { getGeneralWhatsAppUrl } from "@/lib/whatsapp";
 
 export function HeroCarousel() {
   const [index, setIndex] = useState(0);
@@ -158,23 +156,12 @@ function SlideCaption({ slide, active, onHoverChange }: SlideCaptionProps) {
           {slide.text}
         </p>
       </div>
-      <div className="rise flex shrink-0 flex-wrap justify-center gap-3 [animation-delay:0.55s]!">
-        <Link
-          href={slide.cta.href}
-          className="inline-flex h-11 items-center rounded-full bg-ink px-6 text-sm font-bold text-white transition hover:bg-ink/85 md:h-12 md:px-7"
-        >
-          {slide.cta.label}
-        </Link>
-        <a
-          href={getGeneralWhatsAppUrl()}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex h-11 items-center gap-2 rounded-full bg-white px-6 text-sm font-bold shadow-sm transition hover:shadow-md md:h-12"
-        >
-          <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
-          WhatsApp
-        </a>
-      </div>
+      <Link
+        href={slide.cta.href}
+        className="rise inline-flex h-11 shrink-0 items-center rounded-full bg-ink px-6 text-sm font-bold text-white transition [animation-delay:0.55s]! hover:bg-ink/85 md:h-12 md:px-7"
+      >
+        {slide.cta.label}
+      </Link>
     </div>
   );
 }

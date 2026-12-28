@@ -8,15 +8,13 @@ import { Price } from "@/components/product/Price";
 import { ProductMedia } from "@/components/product/ProductMedia";
 import { SizeSelector } from "@/components/product/SizeSelector";
 import { Stars } from "@/components/product/Stars";
-import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { addToCart } from "@/lib/cart";
 import { getColor, productHref, type Product } from "@/lib/catalog";
 import { flyToCart } from "@/lib/fly-to-cart";
-import { getProductWhatsAppUrl } from "@/lib/whatsapp";
 
 const SIZES = "(max-width: 767px) 46vw, (max-width: 1279px) 30vw, 300px";
 
-export function ProductCard({ product }: { product: Product }) {
+export function ProductCard({ product, loopImages = false }: { product: Product; loopImages?: boolean }) {
   const [colorId, setColorId] = useState(product.colors[0].id);
   const [size, setSize] = useState<string | null>(
     product.sizes.length === 1 ? product.sizes[0] : null,
@@ -51,14 +49,22 @@ export function ProductCard({ product }: { product: Product }) {
     <article className="group/card flex h-full flex-col text-center">
       <div
         ref={mediaRef}
-        className="relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface transition duration-300 group-hover/card:-translate-y-1 group-hover/card:shadow-[0_18px_40px_rgb(20_20_20/0.12)]"
+        className={`relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface transition duration-300 group-hover/card:-translate-y-1 group-hover/card:shadow-[0_18px_40px_rgb(20_20_20/0.12)] ${
+          loopImages ? "media-loop" : ""
+        }`}
       >
         <Link
           href={productHref(product.slug, color.id, selectedSize)}
           aria-label={`Ver ${product.name}`}
           className="absolute inset-0"
         >
-          <ProductMedia product={product} colorId={color.id} sizes={SIZES} showBack={showBack} />
+          <ProductMedia
+            product={product}
+            colorId={color.id}
+            sizes={SIZES}
+            showBack={loopImages ? false : showBack}
+            loop={loopImages}
+          />
         </Link>
 
         {product.badge ? (
@@ -68,6 +74,7 @@ export function ProductCard({ product }: { product: Product }) {
         ) : null}
 
         {/* Telas de toque não têm hover: botão para ver o verso. */}
+        {loopImages ? null : (
         <button
           type="button"
           onClick={() => setShowBack((value) => !value)}
@@ -77,6 +84,7 @@ export function ProductCard({ product }: { product: Product }) {
           <Icon name="flip" className="h-3.5 w-3.5" />
           {showBack ? "Frente" : "Verso"}
         </button>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col items-center gap-2 px-1 pt-4">
@@ -108,21 +116,10 @@ export function ProductCard({ product }: { product: Product }) {
           {missingSize && needsSize ? "Escolha o tamanho" : ""}
         </p>
 
-        <div className="mt-auto flex w-full items-center gap-1.5 sm:gap-2">
-          <button type="button" onClick={handleAdd} className="btn-primary h-10 flex-1 px-2 text-xs sm:text-sm">
-            <Icon name={added ? "plus" : "bag"} className="hidden h-4 w-4 sm:block" />
-            {added ? "Adicionado!" : "Adicionar"}
-          </button>
-          <a
-            href={getProductWhatsAppUrl(product, color, selectedSize)}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Pedir ${product.name} pelo WhatsApp`}
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-white transition hover:bg-[#1ebe57]"
-          >
-            <WhatsAppIcon className="h-5 w-5" />
-          </a>
-        </div>
+        <button type="button" onClick={handleAdd} className="btn-primary mt-auto h-10 w-full px-2 text-xs sm:text-sm">
+          <Icon name={added ? "plus" : "bag"} className="hidden h-4 w-4 sm:block" />
+          {added ? "Adicionado!" : "Adicionar"}
+        </button>
       </div>
     </article>
   );

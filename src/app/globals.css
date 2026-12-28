@@ -133,6 +133,14 @@ body {
     opacity: 1;
   }
 
+  /* Destaques: no hover a foto não vai para o verso; o loop troca as fotos com fade + zoom */
+  .media-loop-shot {
+    scale: 1.1;
+  }
+  .media-loop-shot.opacity-100 {
+    scale: 1.06;
+  }
+
   /* Camada de uma cor: entra com fade + zoom ao trocar de cor */
   .color-enter {
     animation: color-in 0.8s var(--ease-out-soft) both;
@@ -202,19 +210,6 @@ body {
   to {
     background-position: -200% 0;
   }
-}
-
-@keyframes marquee {
-  to {
-    translate: -50% 0;
-  }
-}
-.marquee {
-  animation: marquee 32s linear infinite;
-}
-.marquee-area:hover .marquee,
-.marquee-area:focus-within .marquee {
-  animation-play-state: paused;
 }
 
 /* Banner: zoom lento + barra de progresso */
@@ -291,7 +286,6 @@ body {
   *::after {
     transition-duration: 0.01ms !important;
   }
-  .marquee,
   .shake,
   .bump,
   .skeleton,

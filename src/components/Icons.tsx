@@ -15,6 +15,7 @@ const paths = {
   needle: "M20 4 9 15m0 0-4 5 5-4m-1-1 1 1m6.5-10.5 2 2M5 10c-2-4 4-8 6-4s-6 6-4 9",
   pin: "M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z",
   chat: "M4 5h16v11H9l-5 4V5Zm4 4h8M8 12h5",
+  pix: "m12 3 9 9-9 9-9-9 9-9Zm-3.5 9h7M12 8.5v7",
 } as const;
 
 export type IconName = keyof typeof paths;

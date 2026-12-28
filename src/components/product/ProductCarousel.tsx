@@ -12,9 +12,11 @@ type Props = {
   products: Product[];
   href?: string;
   id?: string;
+  /** Percorre todas as fotos do produto no hover. */
+  loopImages?: boolean;
 };
 
-export function ProductCarousel({ title, products, href, id }: Props) {
+export function ProductCarousel({ title, products, href, id, loopImages = false }: Props) {
   const trackRef = useRef<HTMLUListElement>(null);
   const [scroll, setScroll] = useState({ start: true, end: true, offset: 0, ratio: 1 });
 
@@ -75,7 +77,7 @@ export function ProductCarousel({ title, products, href, id }: Props) {
                 className="shrink-0 basis-[47%] snap-start md:basis-[calc((100%-2rem)/3)] xl:basis-[calc((100%-3rem)/4)]"
               >
                 <Reveal className="h-full" delay={Math.min(index, 3) * 0.08}>
-                  <ProductCard product={product} />
+                  <ProductCard product={product} loopImages={loopImages} />
                 </Reveal>
               </li>
             ))}

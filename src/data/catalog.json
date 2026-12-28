@@ -1,6 +1,6 @@
 {
   "settings": {
-    "maxInstallments": 4,
+    "maxInstallments": 5,
     "minInstallmentValue": 30
   },
   "categories": [

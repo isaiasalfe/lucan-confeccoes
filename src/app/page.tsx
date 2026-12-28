@@ -18,6 +18,7 @@ function Shelf({ slug }: { slug: string }) {
       title={segment.label}
       href={`/categoria/${slug}`}
       products={getSegmentProducts(slug)}
+      loopImages={slug === "destaques"}
     />
   );
 }

@@ -50,17 +50,18 @@ export const siteConfig = {
   copyrightYear: 2026,
   /** Mensagens que se alternam na faixa amarela do topo. */
   announcements: [
-    "Frete grátis — consulte as condições",
+    "Frete grátis a partir de R$ 500,00",
     "Uniformes e jalecos personalizados",
-    "Parcele em até 4x sem juros",
+    "Parcele em até 5x sem juros",
+    "5% OFF em pagamentos via Pix",
   ],
   /** Faixa em movimento abaixo do banner. Anuncie só o que a loja oferece. */
   benefits: [
-    { icon: "truck", title: "Entrega rápida", text: "Pronta entrega na loja" },
-    { icon: "box", title: "Frete grátis", text: "Consulte condições" },
-    { icon: "card", title: "Parcelamento", text: "Até 4x sem juros" },
-    { icon: "needle", title: "Personalização", text: "Bordado e gravação a laser" },
-    { icon: "pin", title: "Loja em Lavras", text: "Atendimento próximo" },
-    { icon: "chat", title: "Orçamento", text: "Rápido pelo WhatsApp" },
+    { icon: "card", title: "Parcelamento", text: "Até 5x sem juros" },
+    { icon: "box", title: "Frete grátis", text: "A partir de R$ 500,00" },
+    { icon: "truck", title: "Entrega rápida", text: "Envio imediato" },
+    { icon: "pin", title: "Entregas locais", text: "R$ 10,00" },
+    { icon: "pin", title: "Entregas locais", text: "Grátis a partir de R$ 200,00" },
+    { icon: "pix", title: "5% OFF", text: "Pagamentos via Pix" },
   ],
 } as const;

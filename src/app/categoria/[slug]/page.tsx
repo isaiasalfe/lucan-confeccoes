@@ -53,7 +53,7 @@ export default async function CategoryPage({ params }: PageProps<"/categoria/[sl
         {items.map((product, index) => (
           <li key={product.slug}>
             <Reveal className="h-full" delay={(index % 4) * 0.08}>
-              <ProductCard product={product} />
+              <ProductCard product={product} loopImages={slug === "destaques"} />
             </Reveal>
           </li>
         ))}
